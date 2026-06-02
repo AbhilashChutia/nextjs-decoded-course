@@ -1,6 +1,13 @@
 import { ReactNode } from "react";
-import "./globals.css";
 import Link from "next/link";
+import "./globals.css";
+import { Inter } from "next/font/google";
+
+const inter = Inter({
+    subsets: ["latin"],
+    weight: ["400", "700"],
+    display: "swap",
+});
 
 export default function RootLayout({ children }: { children: ReactNode }) {
     return (
@@ -8,7 +15,7 @@ export default function RootLayout({ children }: { children: ReactNode }) {
             <head>
                 <title>NextJs Decoded</title>
             </head>
-            <body className="p-2">
+            <body className={`${inter.className} p-2`}>
                 <header className="p-2 bg-gray-700">
                     Navbar
                     <nav className="flex gap-6">
