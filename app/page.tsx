@@ -1,7 +1,7 @@
 import Image from "next/image";
 import React from "react";
-import Counter from "./components/Counter";
-import Link from "next/link";
+// import Counter from "./components/Counter";
+// import Link from "next/link";
 
 const Home = () => {
     return (
@@ -12,11 +12,11 @@ const Home = () => {
                 src="/hero-parrot.jpg"
                 alt="Image of a macaw parrot"
                 width={150}
-                height={200}
+                height={150}
                 className="p-2"
             />
-            <Counter />
-            <Link href="/server-client-demo">Go to Server Client Demo</Link>
+            {/* <Counter />
+            <Link href="/server-client-demo">Go to Server Client Demo</Link> */}
         </>
     );
 };
