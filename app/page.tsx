@@ -1,5 +1,7 @@
 import Image from "next/image";
 import React from "react";
+import Counter from "./components/Counter";
+import Link from "next/link";
 
 const Home = () => {
     return (
@@ -13,6 +15,8 @@ const Home = () => {
                 height={200}
                 className="p-2"
             />
+            <Counter />
+            <Link href="/server-client-demo">Go to Server Client Demo</Link>
         </>
     );
 };
